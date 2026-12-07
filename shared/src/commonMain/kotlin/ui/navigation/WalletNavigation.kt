@@ -908,8 +908,8 @@ private fun WalletNavHost(
                 try {
                     Globals.zkdappCallbackData.value?.let { callbackData ->
                         ZkDAPPAuthenticationViewModel(
-                            spName = "zkDAPP Survey",
-                            spLocation = "zkDAPP Survey Frontend",
+                            spName = "zkDAPP-Census",
+                            spLocation = "zkDAPP-Census Frontend",
                             spImage = null,
                             zkdappRequestData = ZkDAPPRequestData(
                                 callbackUrl = callbackData.callbackUrl,

@@ -152,9 +152,9 @@ Alternatively, use Gradle:
 ./gradlew :androidApp:installDebug
 ```
 
-### Integration with zkDAPP Survey Frontend
+### Integration with zkDAPP-Census Frontend
 
-To test credential sharing with zkDAPP Survey Frontend, see [zkDAPP Survey Frontend README](../zkDAPP-Survey-Frontend/README.md) for setup instructions. Both apps need to run on the same Android emulator.
+To test credential sharing with zkDAPP-Census Frontend, see [zkDAPP-Census Frontend README](../zkDAPP-Census-Frontend/README.md) for setup instructions. Both apps need to run on the same Android emulator.
 
 
 ## Design Principles

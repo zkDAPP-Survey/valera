@@ -90,7 +90,8 @@ class RealCapabilitiesService(
     }
 
     private suspend fun getOnlineStatus() = catchingUnwrapped {
-        HttpClient().get("https://wallet.a-sit.at/check.json")
+        // wallet.a-sit.at's TLS certificate expired (Oct 2026), so probe the FIIssuer backend instead
+        HttpClient().get("https://fiissuer.azurewebsites.net/api/credentials/types/names")
     }.isSuccess
 
     private suspend fun getSignerStatus() = keyStoreService.testSigner()
